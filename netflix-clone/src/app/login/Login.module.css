@@ -1,0 +1,119 @@
+.login {
+    position: relative;
+    height: 100vh;
+    background: url("https://assets.nflxext.com/ffe/siteui/vlv3/f841d4c7-10e1-40af-bcae-07a3f8dc141a/f6d7434e-d6de-4185-a6d4-c77a2d08737b/US-en-20220502-popsignuptwoweeks-perspective_alpha_website_medium.jpg") center no-repeat;
+    background-size: cover;
+}
+
+.loginBackground {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    /* Overlay */
+}
+
+.logo {
+    position: fixed;
+    left: 20px;
+    top: 20px;
+    width: 150px;
+    object-fit: contain;
+    z-index: 100;
+}
+
+.loginButton {
+    position: fixed;
+    right: 20px;
+    top: 20px;
+    padding: 10px 20px;
+    font-size: 1rem;
+    color: white;
+    background-color: #e50914;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    z-index: 100;
+}
+
+.loginGradient {
+    width: 100%;
+    z-index: 1;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.4);
+    background-image: linear-gradient(to top,
+            rgba(0, 0, 0, 0.8) 0,
+            rgba(0, 0, 0, 0) 60%,
+            rgba(0, 0, 0, 0.8) 100%);
+}
+
+.loginBody {
+    z-index: 10;
+    color: white;
+    padding: 20px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgba(0, 0, 0, 0.75);
+    width: 450px;
+    /* fixed width */
+    max-width: 90%;
+    height: 600px;
+    border-radius: 5px;
+    padding-top: 50px;
+    padding-left: 50px;
+    padding-right: 50px;
+}
+
+.loginScreen h1 {
+    font-size: 2rem;
+    margin-bottom: 25px;
+}
+
+.loginScreen form {
+    display: grid;
+    flex-direction: column;
+}
+
+.loginScreen input {
+    outline-width: 0;
+    height: 50px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: none;
+    padding: 15px;
+    background-color: #333;
+    color: white;
+}
+
+.loginScreen button {
+    padding: 15px;
+    font-size: 1rem;
+    color: white;
+    border-radius: 5px;
+    background-color: #e50914;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.loginScreen h4 {
+    text-align: left;
+    margin-top: 30px;
+    font-weight: 500;
+    color: #737373;
+}
+
+.gray {
+    color: gray;
+}
+
+.link:hover {
+    cursor: pointer;
+    text-decoration: underline;
+    color: white;
+}

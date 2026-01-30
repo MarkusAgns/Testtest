@@ -1,0 +1,57 @@
+.nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 20px 4%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+    transition-timing-function: ease-in;
+    transition: all 0.5s;
+    background-color: transparent;
+}
+
+.navBlack {
+    background-color: #111;
+}
+
+.left {
+    display: flex;
+    align-items: center;
+}
+
+.links {
+    display: flex;
+    list-style: none;
+    margin-left: 20px;
+}
+
+.links li {
+    color: white;
+    margin-left: 20px;
+    cursor: pointer;
+    font-weight: 500;
+    font-size: 0.9rem;
+}
+
+.links li:hover {
+    display: block;
+}
+
+.logo {
+    width: 80px;
+    object-fit: contain;
+    cursor: pointer;
+}
+
+.right {
+    display: flex;
+    align-items: center;
+}
+
+.avatar {
+    width: 30px;
+    cursor: pointer;
+    border-radius: 4px;
+}
